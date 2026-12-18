@@ -17,3 +17,9 @@ def test_double_root():
     roots = solve(1, -4, 4)
 
     assert roots == pytest.approx((2.0,))
+
+
+def test_no_real_roots():
+    roots = solve(1, 1, 1)
+
+    assert roots == ()
